@@ -9,7 +9,7 @@ Layout via `render.py` (crop/blur, créditos, legendas animadas, música, títul
 ## Última versão funcional
 Branch `ywqfy1` (commit 2661340, cta_motion). Fluxo GPU mais recente: `render_gpu.py` (NVENC) no PC, fora do repo.
 
-## Produção (detalhes na memória do projeto, ver `backup/memoria/`)
+## Produção (detalhes na memória do projeto, ver `/channel_private/` da memória do projeto)
 Concluídos: memes DIA 1–15 (Drive), notícias NZ/pré-download/preloading/loja/recorde pré-vendas/PRISM, Macca & Friends, GTA vs vida real, Miami Heat PS5 Pro, Jason×Merryweather, intro GTA V×VI, tutorial controle (seta/pisca/vidro), carro explodido, Lucia "HOJE TEM", Jogos Mortais, "Tudo que vai… volta?", Jason entregador, Iron Man trailer (postado), meme "chegando a qualquer destino" (04/12), capas RELA NO JACARE, "07 Missão insana".
 
 ## Alterações recentes
